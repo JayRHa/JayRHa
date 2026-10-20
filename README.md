@@ -20,6 +20,16 @@ Head of AI at [Epic Fusion](https://epicfusion.com/) · 5x Microsoft MVP for AI 
 
 I share the code, implementation details and lessons behind my work with Microsoft Foundry, Intune and Azure.
 
+## Products and learning
+
+| Website | What you will find |
+| --- | --- |
+| [Frontier Engine](https://www.frontierengine.ai/) | AI agents for businesses, connecting company knowledge and tools in everyday work. Built at Epic Fusion. |
+| [WORKAI OUT](https://workaiout.de/en/) | Personal AI coaching and an Academy for leaders and professionals who want to put AI into practice. |
+| [jannikreinhard.com](https://jannikreinhard.com/) | Hands-on articles, books and code on Microsoft Foundry, AI agents, Intune and Azure. |
+
+[Get free AI exercises and join the WORKAI OUT newsletter](https://workaiout.de/en/#newsletter) for practical learning material, starting with a fillable AI training plan.
+
 ## AI and agents
 
 | Repository | What you can use it for |
