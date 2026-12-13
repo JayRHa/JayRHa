@@ -28,6 +28,10 @@ Select the purple star to rewrite a draft in Copilot Chat or Cowork. Review the 
 
 **[See the before and after](https://jayrha.github.io/copilot-prompt-optimizer/)** · [Download v1.3.0](https://github.com/JayRHa/copilot-prompt-optimizer/releases/download/v1.3.0/copilot-prompt-optimizer-1.3.0.zip) · [Watch the walkthrough](https://raw.githubusercontent.com/JayRHa/copilot-prompt-optimizer/main/docs/walkthrough.mp4) · [Source and privacy](https://github.com/JayRHa/copilot-prompt-optimizer#data-handling)
 
+**[Which Copilot answer would you trust?](https://jayrha.github.io/copilot-catalog/lab.html)** Try 15 decisions from my Microsoft 365 toolkit. Start with [a rewrite that quietly changes the audience](https://jayrha.github.io/copilot-catalog/lab.html#copilot-prompt-lab) or [a rollout that looks ready](https://jayrha.github.io/copilot-catalog/lab.html#intune-pilot-gate).
+
+[Watch both cases](https://raw.githubusercontent.com/JayRHa/JayRHa/main/assets/copilot-decision-lab.mp4) · [Get the offline challenge](https://github.com/JayRHa/copilot-catalog/releases/tag/v1.0.0) · [Explore 26 GitHub picks](https://github.com/JayRHa/copilot-catalog/blob/main/RESEARCH.md)
+
 ## Start here
 
 | I want to… | First step |
@@ -37,7 +41,7 @@ Select the purple star to rewrite a draft in Copilot Chat or Cowork. Review the 
 | Review an Intune change | [Compare two snapshots without Azure](https://github.com/JayRHa/foundry-labs/blob/main/examples/intune-change-briefing/review.example.md) and check which questions are still open. |
 | Investigate a device | [Inspect a sample device](https://github.com/JayRHa/intune-device-troubleshooter/blob/main/tests/device.json) before opening the Windows troubleshooter. |
 | Try an agent skill | [Plan a rollout and review the evidence](https://github.com/JayRHa/agent-skills#quickstart) using a fictional change. |
-| Find a Copilot plugin or MCP server | [Search 77 resources](https://jayrha.github.io/copilot-catalog/) or [try the Microsoft 365 agent skill](https://github.com/JayRHa/m365-agent-toolkit/blob/main/skills/microsoft-365-agent/SKILL.md) with a fictional workday. |
+| Find a Copilot plugin or MCP server | [Search 100 resources](https://jayrha.github.io/copilot-catalog/) or [try the Microsoft 365 agent skill](https://github.com/JayRHa/m365-agent-toolkit/blob/main/skills/microsoft-365-agent/SKILL.md) with a fictional workday. |
 
 ## Products and learning
 
