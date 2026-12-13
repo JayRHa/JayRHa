@@ -20,6 +20,14 @@ Head of AI at [Epic Fusion](https://epicfusion.com/) · 5x Microsoft MVP for AI 
 
 I share the code, implementation details and lessons behind my work with Microsoft Foundry, Intune and Azure.
 
+## Start here
+
+| I want to… | First step |
+| --- | --- |
+| Find an Intune remediation | [Search the catalog](https://jayrha.github.io/intune-remediation-scripts/) or [preview an import offline](https://github.com/JayRHa/intune-remediation-scripts/tree/main/tools) before connecting to a tenant. |
+| Check what is assigned to a group | [Try the offline explorer](https://jayrha.github.io/intune-scripts/) or [read the group assignment guide](https://github.com/JayRHa/intune-scripts/tree/main/Get-AllAadGroupAssignments) for the permissions and the policy types covered by the report. |
+| Review an Intune change with AI | [Try the Foundry lab](https://github.com/JayRHa/foundry-labs/tree/main/examples/intune-change-briefing) with a sample change and see what a reviewer should check. |
+
 ## Products and learning
 
 | Website | What you will find |
@@ -36,6 +44,7 @@ I share the code, implementation details and lessons behind my work with Microso
 | --- | --- |
 | [Foundry examples](https://github.com/JayRHa/foundry-examples) | Small examples covering model calls, tools, agents, retrieval, evaluation and tracing |
 | [Foundry labs](https://github.com/JayRHa/foundry-labs) | End-to-end scenarios including Intune change reviews and realtime voice with screen sharing |
+| [Copilot Prompt Optimizer](https://github.com/JayRHa/copilot-prompt-optimizer) | Review a suggested rewrite in Copilot Chat or Cowork before sending it |
 | [Agent Skills](https://github.com/JayRHa/agent-skills) | Reusable instructions, scripts and references for coding agents |
 | [Intune Evidence CLI](https://github.com/JayRHa/intune-evidence-cli) | Collect Intune evidence for device, policy, compliance and application investigations |
 
@@ -46,7 +55,7 @@ I share the code, implementation details and lessons behind my work with Microso
 | [Intune remediation scripts](https://github.com/JayRHa/intune-remediation-scripts) | Detection and remediation packages for Intune |
 | [Intune scripts](https://github.com/JayRHa/intune-scripts) | PowerShell administration and device-management tasks |
 | [Custom compliance scripts](https://github.com/JayRHa/intune-custom-compliance-scripts) | Custom compliance checks and configuration assessment |
-| [Document Manager](https://github.com/JayRHa/document-manager) | Self-hosted document processing and management |
+| [Intune device troubleshooter](https://github.com/JayRHa/intune-device-troubleshooter) | Investigate a managed device and review remediation options |
 
 ## Books and talks
 
@@ -61,7 +70,9 @@ I share the code, implementation details and lessons behind my work with Microso
 
 I publish hands-on guides at [jannikreinhard.com](https://jannikreinhard.com/) and Microsoft admin notes at [msnugget.com](https://msnugget.com/). My talks cover Intune, Microsoft Foundry, AI agents and automation.
 
-[Browse the public repository index](https://github.com/JayRHa/.github/blob/main/REPOSITORIES.md) for tools, examples, book code and archived references.
+## Other projects
+
+[Document Manager](https://github.com/JayRHa/document-manager) is a self-hosted archive with local OCR, a searchable library and review queues. [See the interface](https://github.com/JayRHa/document-manager/blob/main/assets/library.png).
 
 ## Technologies
 
