@@ -26,7 +26,10 @@ I share the code, implementation details and lessons behind my work with Microso
 | --- | --- |
 | Find an Intune remediation | [Search the catalog](https://jayrha.github.io/intune-remediation-scripts/) or [preview an import offline](https://github.com/JayRHa/intune-remediation-scripts/tree/main/tools) before connecting to a tenant. |
 | Check what is assigned to a group | [Try the offline explorer](https://jayrha.github.io/intune-scripts/) or [read the group assignment guide](https://github.com/JayRHa/intune-scripts/tree/main/Get-AllAadGroupAssignments) for the permissions and the policy types covered by the report. |
-| Review an Intune change with AI | [Try the Foundry lab](https://github.com/JayRHa/foundry-labs/tree/main/examples/intune-change-briefing) with a sample change and see what a reviewer should check. |
+| Review an Intune change | [Compare two snapshots without Azure](https://github.com/JayRHa/foundry-labs/blob/main/examples/intune-change-briefing/review.example.md) and check which questions are still open. |
+| Investigate a device | [Inspect a sample device](https://github.com/JayRHa/intune-device-troubleshooter/blob/main/tests/device.json) before opening the Windows troubleshooter. |
+| Try an agent skill | [Plan a rollout and review the evidence](https://github.com/JayRHa/agent-skills#quickstart) using a fictional change. |
+| Improve a Copilot prompt | [Try the browser extension](https://github.com/JayRHa/copilot-prompt-optimizer#quickstart) to preview a rewrite before sending it. |
 
 ## Products and learning
 
