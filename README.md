@@ -20,6 +20,14 @@ Head of AI at [Epic Fusion](https://epicfusion.com/) · 5x Microsoft MVP for AI 
 
 I share the code, implementation details and lessons behind my work with Microsoft Foundry, Intune and Azure.
 
+## Try Prompt Optimizer in Copilot
+
+[![A draft Windows update request in Copilot and the purple rewrite button](https://raw.githubusercontent.com/JayRHa/copilot-prompt-optimizer/main/docs/work-chat.webp)](https://jayrha.github.io/copilot-prompt-optimizer/)
+
+Select the purple star to rewrite a draft in Copilot Chat or Cowork. Review the result in place or undo it. The Chrome and Edge extension uses your own Microsoft Foundry deployment and leaves sending to you.
+
+**[See the before and after](https://jayrha.github.io/copilot-prompt-optimizer/)** · [Download v1.3.0](https://github.com/JayRHa/copilot-prompt-optimizer/releases/download/v1.3.0/copilot-prompt-optimizer-1.3.0.zip) · [Watch the walkthrough](https://raw.githubusercontent.com/JayRHa/copilot-prompt-optimizer/main/docs/walkthrough.mp4) · [Source and privacy](https://github.com/JayRHa/copilot-prompt-optimizer#data-handling)
+
 ## Start here
 
 | I want to… | First step |
@@ -29,7 +37,7 @@ I share the code, implementation details and lessons behind my work with Microso
 | Review an Intune change | [Compare two snapshots without Azure](https://github.com/JayRHa/foundry-labs/blob/main/examples/intune-change-briefing/review.example.md) and check which questions are still open. |
 | Investigate a device | [Inspect a sample device](https://github.com/JayRHa/intune-device-troubleshooter/blob/main/tests/device.json) before opening the Windows troubleshooter. |
 | Try an agent skill | [Plan a rollout and review the evidence](https://github.com/JayRHa/agent-skills#quickstart) using a fictional change. |
-| Improve a Copilot prompt | [Try the browser extension](https://github.com/JayRHa/copilot-prompt-optimizer#quickstart) to preview a rewrite before sending it. |
+| Find a Copilot plugin or MCP server | [Search 77 resources](https://jayrha.github.io/copilot-catalog/) or [try the Microsoft 365 agent skill](https://github.com/JayRHa/m365-agent-toolkit/blob/main/skills/microsoft-365-agent/SKILL.md) with a fictional workday. |
 
 ## Products and learning
 
@@ -45,6 +53,8 @@ I share the code, implementation details and lessons behind my work with Microso
 
 | Repository | What you can use it for |
 | --- | --- |
+| [Copilot Catalog](https://github.com/JayRHa/copilot-catalog) | Filter examples by client, save resources and compare packages |
+| [Microsoft 365 Agent Toolkit](https://github.com/JayRHa/m365-agent-toolkit) | 15 skills, nine downloads, two local bots and two MCP servers |
 | [Foundry examples](https://github.com/JayRHa/foundry-examples) | Small examples covering model calls, tools, agents, retrieval, evaluation and tracing |
 | [Foundry labs](https://github.com/JayRHa/foundry-labs) | End-to-end scenarios including Intune change reviews and realtime voice with screen sharing |
 | [Copilot Prompt Optimizer](https://github.com/JayRHa/copilot-prompt-optimizer) | Review a suggested rewrite in Copilot Chat or Cowork before sending it |
